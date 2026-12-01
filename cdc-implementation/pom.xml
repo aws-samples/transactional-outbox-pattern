@@ -24,7 +24,7 @@
         <java.version>21</java.version>
         <spring-cloud.version>2025.1.4</spring-cloud.version>
         <spring-cloud-aws.version>4.2.1</spring-cloud-aws.version>
-        <aws-sdk.version>2.57.12</aws-sdk.version>
+        <aws-sdk.version>2.59.11</aws-sdk.version>
         <springdoc.version>3.2.0</springdoc.version>
         <spring-retry.version>2.0.13</spring-retry.version>
         <!-- Security patches for transitive dependencies of the Kinesis Client Library. -->

@@ -22,7 +22,7 @@
     </licenses>
     <properties>
         <java.version>21</java.version>
-        <aws-sdk.version>2.57.12</aws-sdk.version>
+        <aws-sdk.version>2.59.11</aws-sdk.version>
         <springdoc.version>3.2.0</springdoc.version>
         <spring-retry.version>2.0.13</spring-retry.version>
     </properties>
