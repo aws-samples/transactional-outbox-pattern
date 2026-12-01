@@ -6,7 +6,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>com.amazonaws.samples</groupId>
@@ -23,7 +23,7 @@
     <properties>
         <java.version>21</java.version>
         <aws-sdk.version>2.57.12</aws-sdk.version>
-        <springdoc.version>3.2.0</springdoc.version>
+        <springdoc.version>3.2.1</springdoc.version>
         <spring-retry.version>2.0.13</spring-retry.version>
     </properties>
     <dependencyManagement>
